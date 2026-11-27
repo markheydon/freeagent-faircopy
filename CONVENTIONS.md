@@ -2,8 +2,8 @@
 
 # Conventions
 
-**Project:** Acme.Project
-**Last updated:** (date)
+**Project:** FreeAgent Faircopy
+**Last updated:** 2026-11-27
 
 When in doubt, follow this file. Significant architecture changes need an ADR.
 
@@ -13,10 +13,10 @@ When in doubt, follow this file. Significant architecture changes need an ADR.
 
 ```
 src/
-└── Acme.Project/
+└── Faircopy/
 
 tests/
-└── Acme.Project.Tests/
+└── Faircopy.Tests/
 ```
 
 Add folders (`samples/`, `docs/`, Blazor projects, etc.) as the product grows. Update this section when layout changes.

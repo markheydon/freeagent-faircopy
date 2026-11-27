@@ -1,4 +1,4 @@
-namespace Acme.Project.Tests;
+namespace Faircopy.Tests;
 
 public sealed class PlaceholderTests
 {

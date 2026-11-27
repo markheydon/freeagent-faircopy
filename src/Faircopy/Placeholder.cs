@@ -1,4 +1,4 @@
-namespace Acme.Project;
+namespace Faircopy;
 
 /// <summary>
 /// Replace this project with your library, Blazor components, or other code.

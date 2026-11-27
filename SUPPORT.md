@@ -1,5 +1,7 @@
 # Support
 
-Open a [GitHub issue](https://github.com/markheydon/csharp-oss-template/issues) for bugs and questions about this template.
+Open a [GitHub issue](https://github.com/markheydon/freeagent-faircopy/issues) for bugs and feature requests.
 
-After forking, replace this link with your repository issue tracker.
+For security vulnerabilities, see [SECURITY.md](SECURITY.md).
+
+Usage questions can go to [GitHub Discussions](https://github.com/markheydon/freeagent-faircopy/discussions) when enabled, or an issue labelled as a question.

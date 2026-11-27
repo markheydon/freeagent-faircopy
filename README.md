@@ -1,20 +1,22 @@
-# C# OSS project template (full)
+# FreeAgent Faircopy
 
-GitHub template for **Mark Heydon**-style open source .NET repositories: governance markdown, agent skills and rules, CI, optional GitHub Releases on tags, Dev Containers / Codespaces, **Aspire**, **Spec Kit**, and xUnit v3 tests. Works for apps, tools, and general OSS code; use a dedicated library or API-client template when NuGet is the primary deliverable.
+A read-only bridge that turns FreeAgent into data you can query, snapshot, and use in Excel, Power BI, and agents.
 
-**Need a lighter scaffold?** Use the [basic template](https://github.com/markheydon/csharp-oss-template) (no Aspire or Spec Kit). You can slim this repo with `bash scripts/remove-aspire.sh` and `bash scripts/remove-spec-kit.sh`.
+FreeAgent remains the accounting system of record. Faircopy keeps a queryable local copy with history, friendly views, and exports. It does not post, edit, or reconcile anything in FreeAgent.
 
-**Using this template:** click **Use this template** on GitHub, then follow [TEMPLATE.md](TEMPLATE.md).
+FreeAgent is a trademark of its owner. This tool is not an official FreeAgent integration; it describes what the software talks to.
 
-**HTTP API client SDK?** Start from [dotnet-api-client-template](https://github.com/markheydon/dotnet-api-client-template) instead (NuGet, typed `HttpClient`, sample console, Pages docs).
+## Roadmap
+
+Product milestones and Spec Kit slices live in [ROADMAP.md](ROADMAP.md). Implementation starts from entry **R1** via `/speckit.specify` inside the Dev Container (Spec Kit is not required to read the roadmap).
 
 ## Quick start
 
 In a dev environment with the .NET 10 SDK, or inside the [Dev Container](.devcontainer/devcontainer.json):
 
 ```bash
-dotnet build Repo.slnx -c Release -warnaserror
-dotnet test Repo.slnx -c Release --no-build
+dotnet build Faircopy.slnx -c Release -warnaserror
+dotnet test Faircopy.slnx -c Release --no-build
 ```
 
 ## Repository layout
@@ -22,15 +24,13 @@ dotnet test Repo.slnx -c Release --no-build
 | Path | Purpose |
 |------|---------|
 | `GOALS.md`, `SCOPE.md`, `CONVENTIONS.md` | Product and coding context for humans and agents |
+| `ROADMAP.md` | Public feature roadmap and spec-of-specs slices |
 | `AGENTS.md` | Operating rules for coding agents |
 | `.agents/skills/` | Agent Skills (`SKILL.md` per folder) |
 | `.cursor/rules/`, `.cursor/commands/` | Optional Cursor-specific rules and commands |
-| `.devcontainer/` | Dev Container for local VS Code / GitHub Codespaces |
-| `scripts/remove-*.sh` | Optional-stack removal (Aspire, Spec Kit, em-dash CI) |
+| `.devcontainer/` | Dev Container for local VS Code / GitHub Codespaces (includes Spec Kit) |
 | `plan/` | Release and PR policy |
 | `adr/` | Architectural decision records |
-
-Private repositories can use the same layout; see [TEMPLATE.md](TEMPLATE.md) (section 5).
 
 ## Licence
 

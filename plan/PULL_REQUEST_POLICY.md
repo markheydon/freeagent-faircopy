@@ -17,8 +17,8 @@ Canonical taxonomy: [`solo-dev-board/plan/LABEL_STRATEGY.md`](https://github.com
 Examples:
 
 ```text
-[Chore] Rename Acme.Project template placeholders (#1)
-[Story] Add first domain feature behind GOALS.md scope (#2)
+[Chore] Customise repository from csharp-oss-template (#1)
+[Story] Implement ROADMAP R1 manifest and balance slice (#2)
 ```
 
 Do not use Conventional Commits prefixes (`feat:`, `fix:`) or raw label names in titles.
@@ -62,4 +62,4 @@ Dependabot PRs: `type/chore`, `priority/medium`, `status/todo` (see [dependabot.
 2. Title matches policy.
 3. Template completed.
 4. Labels applied (`type/*`, `priority/*`, `status/in-review`).
-5. `bash scripts/verify-no-em-dash.sh`, `dotnet format` / build / test pass for `Repo.slnx` (Release).
+5. `bash scripts/verify-no-em-dash.sh`, `dotnet format` / build / test pass for `Faircopy.slnx` (Release).

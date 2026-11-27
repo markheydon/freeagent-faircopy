@@ -10,9 +10,9 @@ Repeat this cycle until the review is clear of actionable findings:
 
    ```bash
    bash scripts/verify-no-em-dash.sh
-   dotnet format Repo.slnx --verify-no-changes
-   dotnet build Repo.slnx -c Release -warnaserror
-   dotnet test Repo.slnx -c Release --no-build
+   dotnet format Faircopy.slnx --verify-no-changes
+   dotnet build Faircopy.slnx -c Release -warnaserror
+   dotnet test Faircopy.slnx -c Release --no-build
    ```
 
    Fix any failures before the next loop.

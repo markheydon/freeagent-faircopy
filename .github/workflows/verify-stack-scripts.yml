@@ -42,6 +42,6 @@ jobs:
 
       - name: Format, build, and test
         run: |
-          dotnet format Repo.slnx --verify-no-changes
-          dotnet build Repo.slnx -c Release -warnaserror
-          dotnet test Repo.slnx -c Release --no-build
+          dotnet format Faircopy.slnx --verify-no-changes
+          dotnet build Faircopy.slnx -c Release -warnaserror
+          dotnet test Faircopy.slnx -c Release --no-build

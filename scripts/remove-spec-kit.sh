@@ -27,7 +27,6 @@ source "${script_dir}/lib/require-tools.sh"
 strip_py="${script_dir}/lib/strip-stack-region.py"
 marker_files=(
   AGENTS.md
-  TEMPLATE.md
   .cursor/rules/skills-location.mdc
 )
 

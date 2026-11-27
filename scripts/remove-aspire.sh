@@ -27,7 +27,6 @@ source "${script_dir}/lib/require-tools.sh"
 strip_py="${script_dir}/lib/strip-stack-region.py"
 marker_files=(
   AGENTS.md
-  TEMPLATE.md
   .cursor/rules/skills-location.mdc
   .cursor/rules/csharp.mdc
   .cursor/rules/testing.mdc
@@ -113,6 +112,6 @@ if $dry_run; then
 else
   echo "Aspire stack removed. Commit changes, then run:"
   echo "  bash scripts/verify-no-em-dash.sh"
-  echo "  dotnet build Repo.slnx -c Release -warnaserror"
-  echo "  dotnet test Repo.slnx -c Release --no-build"
+  echo "  dotnet build Faircopy.slnx -c Release -warnaserror"
+  echo "  dotnet test Faircopy.slnx -c Release --no-build"
 fi
